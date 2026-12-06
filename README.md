@@ -43,7 +43,6 @@ index.html
 </head>
 <body>
 
-    <!-- Navigation Bar -->
     <header>
         <nav class="navbar">
             <h1 class="logo">Royal Spice</h1>
@@ -57,7 +56,6 @@ index.html
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h2>Welcome to Royal Spice</h2>
@@ -72,7 +70,6 @@ index.html
         </div>
     </section>
 
-    <!-- About Section -->
     <section class="about">
         <h2>About Royal Spice</h2>
 
@@ -84,7 +81,6 @@ index.html
         </p>
     </section>
 
-    <!-- Specialities Section -->
     <section class="specialities">
         <h2>Our Specialities</h2>
 
@@ -114,7 +110,6 @@ index.html
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
         <p>Designed by ANUSIYA S</p>
@@ -170,7 +165,6 @@ menu.html
             </div>
 
         
-
             <div class="food-card">
                 <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398" alt="Butter Chicken">
                 <h3>Butter Chicken</h3>
@@ -244,7 +238,6 @@ menu.html
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
         <p>Designed by ANUSIYA S</p>
